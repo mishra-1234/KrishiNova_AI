@@ -26,6 +26,14 @@ secrets/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
+# ML datasets and model weights
+python-ai-service/data/raw/
+python-ai-service/data/processed/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
 
 # IDE
 .idea/
