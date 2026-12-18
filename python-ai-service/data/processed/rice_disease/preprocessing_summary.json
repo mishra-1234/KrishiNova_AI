@@ -1,0 +1,1650 @@
+{
+  "raw_dir": "E:\\KrishiNova AI\\python-ai-service\\data\\raw\\rice_disease\\original\\Original Images",
+  "output_dir": "E:\\KrishiNova AI\\python-ai-service\\data\\processed\\rice_disease",
+  "random_seed": 42,
+  "phash_threshold": 4,
+  "target_image_size": [
+    160,
+    160
+  ],
+  "output_format": "JPEG",
+  "color_mode": "RGB",
+  "original_image_count": 1701,
+  "retained_image_count": 1651,
+  "raw_class_counts": {
+    "Bacterial Leaf Blight": 180,
+    "Brown Spot": 267,
+    "Healthy Rice Leaf": 157,
+    "Leaf Blast": 305,
+    "Leaf scald": 189,
+    "Narrow Brown Leaf Spot": 117,
+    "Rice Hispa": 215,
+    "Sheath Blight": 271
+  },
+  "retained_class_counts": {
+    "Bacterial Leaf Blight": 179,
+    "Brown Spot": 260,
+    "Healthy Rice Leaf": 154,
+    "Leaf Blast": 270,
+    "Leaf scald": 189,
+    "Narrow Brown Leaf Spot": 117,
+    "Rice Hispa": 215,
+    "Sheath Blight": 267
+  },
+  "exact_within_class_exclusions_count": 48,
+  "exact_within_class_exclusions": [
+    {
+      "sha256": "00b595d9c3d023c348905fbb5449a9bf291459c3ae192d69f0e1fa2e2422d75b",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (243).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (244).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "02dfe1cb0031742eb41d32af4e9999227400b4886bc666892445d2cf9c5a90f7",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (160).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (284).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "0618a1cbea85f523399b790f25afa30904b9685ab9004718f886e7852b24be55",
+      "label": "Sheath Blight",
+      "kept_rel_path": "Sheath Blight/Sheath_blight  (87).jpg",
+      "excluded_rel_path": "Sheath Blight/Sheath_blight  (88).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "06fb9c7e7bc69b03013b6ef5a68151850d57d719f4b9eea99e323fefabfea26a",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (167).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (168).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "0a396c19b6edfcd67428ee628fb6caf4d80a94b3a4fa7b97fb41cca3cdd1ba7f",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (290).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (291).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "0fbc7cd56dfd9ab764074d6eac06a8f114218cb68dddb5f78f46fa81b90eee1d",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (156).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (157).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "13c7351f1033379327d807c3981e7c5553022ff7b8608e792e128612ddec9fe8",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (143).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (144).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "140637fab00d260c838453610dca04f92b30fdc14b76d6eef61421b49ee01aa3",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (22).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (23).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "17446f1e40c83503155f5d6cc184bd372f0c45e8b6c4f8c9d0bbfd188a3f96e0",
+      "label": "Sheath Blight",
+      "kept_rel_path": "Sheath Blight/Sheath_blight  (90).jpg",
+      "excluded_rel_path": "Sheath Blight/Sheath_blight  (91).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "19894dd0fd05b0044dbb39b31436ffa8931dc6aa485c1e48fc47ec888ab2f55b",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (170).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (171).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "1c6b06fb2b76cc60bda23468647410305b7df80a5a08801701c90fc541cd6b3d",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (154).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (155).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "28026d0644af357707d632c3d8a68e0c712a01f3239083b1fb47e9f3b1bf6e4c",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (158).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (159).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "2f53424721035505cb153927746bffc0ecf0dcb8cc3618f2269472a7770dd374",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (182).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (183).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "45b5fbdf3349cc9a8a457d5941cbf0a5c49ce809900c86e312e99fbb7d24be3b",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (149).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (150).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "49ebfe7cff69f818c3e4f0886e2826e0d80126044c757af9a790c23e97e351ba",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (147).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (148).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "514038f529025cd599c65e0b6223f25c3c63e6cc7c688dd3c1f1bd2230637815",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (179).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (180).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "5cf1c936bef6ad4faf88ff89e6372fb09c28382fab898f65e934d6283835b2b1",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (172).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (173).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "627067ee4c63d1d37380d87c0a4947a62068c2a55f65d5b754dc8a36112e204f",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (287).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (288).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "693afa158df0e3c86156da12a45c9f30f6deeb348806958397501e69611026fd",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (171).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (172).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "6e4a4a3d7d095b262ff6e9b396c2ca65491d795ae4841c00ca74ed3e23e7dea4",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (17).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (18).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "76bbde00aecc205d31b1a37681c821a3723cc017f5d305016e927e2720350196",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (152).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (153).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "82696eceb9e2645beeca9fb61c4ba5232cf9e7b1fec93dd1c6fbf48be291ee4c",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (177).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (178).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "862a6789d463cc5db2b67b0d041a29f5339cb7ab5fd5581b83bd5d225322cf52",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (168).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (169).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "866eb40aadb2ecdba9c42c19605efeae92fa0d186ef5e65cdd1cd8b6f83cfdea",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (141).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (142).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "8ad31021bcfc761c532c68f845fa32e5b0c9021af2c57486749ca38d3d5243c5",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (136).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (137).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "9554b6f64fad0dde3ec3da17b87339e74cd64edf35eec4c8ef8fd96d847d2294",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (282).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (283).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "96eebfdf9d9ee5cc32991b7801c2781622fcffd87d663104f15383f4b853bdaf",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (292).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (293).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "9e0fb71ca9add9a0db84dcea509f77ae448a2df516a8409e5a23d0f82b9dbceb",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (176).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (177).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "a00852aeb1c0c7f4de5e9456c813ce38460216bb4ac7199757200c01e753b77b",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (167).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (238).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "a038d52a5bdf2155822d4eb15c153e4fff46b4455eeac592251c8bf46e1aff97",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (161).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (162).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "a3846cec722ba24a24262308cf092b7071b31265ad6b5455001bb7a9946f8e57",
+      "label": "Healthy Rice Leaf",
+      "kept_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (3).jpg",
+      "excluded_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (4).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "a7cf75f9b8efd4a4fcc0e419df228483dc4f3fe92f56abfbdc21c39723271eac",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (15).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (16).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "ade28ccc035362e991a1603e977e1e03b510062ea149eb695be33c8d50e18c3b",
+      "label": "Sheath Blight",
+      "kept_rel_path": "Sheath Blight/Sheath_blight  (35).jpg",
+      "excluded_rel_path": "Sheath Blight/Sheath_blight  (36).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "b3eb5da3add8df1e5e7aa01fb142f7fa7ac4ab3eff0009aed213311f54d773ca",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (20).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (21).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "b9ee2b1d40ed4c3ca55541c671233c278ee46070b347259eb8366bd9b9b9ec6e",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (163).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (164).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "bc5d9f9546b045a9bb3cc807d34d05e3263800c45321f10d3bf1cf143743ec07",
+      "label": "Sheath Blight",
+      "kept_rel_path": "Sheath Blight/Sheath_blight  (85).jpg",
+      "excluded_rel_path": "Sheath Blight/Sheath_blight  (86).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "cc32c6a2f840c68802c37f1d47977eba13e149a3ab8c2b27189c2ac3aadd9b64",
+      "label": "Healthy Rice Leaf",
+      "kept_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (41).jpg",
+      "excluded_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (42).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "cd9224b77f0878d15792961bd57614a3dba3a66c8ce299cc081e904242b1b60b",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (169).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (170).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "d20bc327411f1953c892dd15017c8a94b83c789d465d82303deced2bbac5e76d",
+      "label": "Brown Spot",
+      "kept_rel_path": "Brown Spot/Brown_spot  (174).jpg",
+      "excluded_rel_path": "Brown Spot/Brown_spot  (175).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "d2b58750b2fd90e490b0713c4563eb91f9d3618a5ad57f58fffa831f4aa32929",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (165).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (166).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "e0d6fb39736db4ded243185216ac9d30d59315055d543746477e211ea5d97841",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (145).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (146).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "e285e72a2c2aa29c9ae00f9d5a3533c8a20ee0b05418aef14ce63489861961ac",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (151).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (19).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "eda2484cdeb848125c0e43e1c399c8c56e46c9de9b1c94fe5a3858284237c8f8",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (173).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (174).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "f1665b6b897301903b822f094f0ebf67419b29a90099820aad7795329e8cf06e",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (285).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (286).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "f345b9a9be05c0f0ac34ed621768683c1a32dde97c0f61db2c3c3a3d8bc732d8",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (181).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (24).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "f57487084f2012d528f3ab289e32116fda9065fa30646630899a025da1885d2e",
+      "label": "Healthy Rice Leaf",
+      "kept_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (37).jpg",
+      "excluded_rel_path": "Healthy Rice Leaf/Healthy_rice_leaf  (39).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "f8efee7f1975c36e42fc0e7c236dd0fa555705304252ebf0909981269c10adbd",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (279).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (280).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    },
+    {
+      "sha256": "fb0a78b69fb847e4518618d807012d788a955f93c06c62b1aa0fdc14ae7ca290",
+      "label": "Leaf Blast",
+      "kept_rel_path": "Leaf Blast/Leaf_blast  (175).jpg",
+      "excluded_rel_path": "Leaf Blast/Leaf_blast  (176).jpg",
+      "reason": "Exact within-class SHA-256 duplicate."
+    }
+  ],
+  "cross_class_conflict_exclusions_count": 2,
+  "cross_class_conflict_groups": [
+    {
+      "sha256": "f788382af1a79265bb3f3aa0d0c11587e56610649e02f05b9ebc84314394839e",
+      "classes": [
+        "Bacterial Leaf Blight",
+        "Leaf Blast"
+      ],
+      "reason": "Cross-class exact SHA-256 duplicate (ambiguous label).",
+      "excluded_files": [
+        {
+          "label": "Bacterial Leaf Blight",
+          "rel_path": "Bacterial Leaf Blight/Bacterial_leaf_Blight  (33).jpg"
+        },
+        {
+          "label": "Leaf Blast",
+          "rel_path": "Leaf Blast/Leaf_blast  (289).jpg"
+        }
+      ]
+    }
+  ],
+  "near_duplicate_multi_groups_count": 102,
+  "near_duplicate_images_in_multi_groups": 295,
+  "near_duplicate_total_groups": 1458,
+  "near_duplicate_groups": [
+    {
+      "group_id": 2,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (100).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (99).jpg"
+      ]
+    },
+    {
+      "group_id": 37,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (132).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (133).jpg"
+      ]
+    },
+    {
+      "group_id": 58,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (152).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (29).jpg"
+      ]
+    },
+    {
+      "group_id": 61,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (155).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (156).jpg"
+      ]
+    },
+    {
+      "group_id": 92,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (21).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (22).jpg"
+      ]
+    },
+    {
+      "group_id": 125,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (54).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (55).jpg"
+      ]
+    },
+    {
+      "group_id": 132,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (61).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (62).jpg"
+      ]
+    },
+    {
+      "group_id": 142,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (71).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (72).jpg"
+      ]
+    },
+    {
+      "group_id": 158,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (87).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (88).jpg"
+      ]
+    },
+    {
+      "group_id": 162,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (91).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (92).jpg"
+      ]
+    },
+    {
+      "group_id": 163,
+      "size": 2,
+      "classes": [
+        "Bacterial Leaf Blight"
+      ],
+      "files": [
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (93).jpg",
+        "Bacterial Leaf Blight/Bacterial_leaf_Blight  (94).jpg"
+      ]
+    },
+    {
+      "group_id": 168,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (1).jpg",
+        "Brown Spot/Brown_spot  (187).jpg",
+        "Brown Spot/Brown_spot  (2).jpg"
+      ]
+    },
+    {
+      "group_id": 170,
+      "size": 4,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (100).jpg",
+        "Brown Spot/Brown_spot  (101).jpg",
+        "Brown Spot/Brown_spot  (102).jpg",
+        "Brown Spot/Brown_spot  (103).jpg"
+      ]
+    },
+    {
+      "group_id": 171,
+      "size": 4,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (104).jpg",
+        "Brown Spot/Brown_spot  (105).jpg",
+        "Brown Spot/Brown_spot  (106).jpg",
+        "Brown Spot/Brown_spot  (107).jpg"
+      ]
+    },
+    {
+      "group_id": 172,
+      "size": 7,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (108).jpg",
+        "Brown Spot/Brown_spot  (109).jpg",
+        "Brown Spot/Brown_spot  (111).jpg",
+        "Brown Spot/Brown_spot  (112).jpg",
+        "Brown Spot/Brown_spot  (113).jpg",
+        "Brown Spot/Brown_spot  (114).jpg",
+        "Brown Spot/Brown_spot  (115).jpg"
+      ]
+    },
+    {
+      "group_id": 175,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (116).jpg",
+        "Brown Spot/Brown_spot  (117).jpg"
+      ]
+    },
+    {
+      "group_id": 176,
+      "size": 5,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (118).jpg",
+        "Brown Spot/Brown_spot  (119).jpg",
+        "Brown Spot/Brown_spot  (120).jpg",
+        "Brown Spot/Brown_spot  (121).jpg",
+        "Brown Spot/Brown_spot  (122).jpg"
+      ]
+    },
+    {
+      "group_id": 192,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (136).jpg",
+        "Brown Spot/Brown_spot  (137).jpg"
+      ]
+    },
+    {
+      "group_id": 213,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (156).jpg",
+        "Brown Spot/Brown_spot  (229).jpg"
+      ]
+    },
+    {
+      "group_id": 241,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (186).jpg",
+        "Brown Spot/Brown_spot  (240).jpg"
+      ]
+    },
+    {
+      "group_id": 277,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (22).jpg",
+        "Brown Spot/Brown_spot  (23).jpg"
+      ]
+    },
+    {
+      "group_id": 296,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (24).jpg",
+        "Brown Spot/Brown_spot  (25).jpg",
+        "Brown Spot/Brown_spot  (26).jpg"
+      ]
+    },
+    {
+      "group_id": 323,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (27).jpg",
+        "Brown Spot/Brown_spot  (28).jpg",
+        "Brown Spot/Brown_spot  (29).jpg"
+      ]
+    },
+    {
+      "group_id": 324,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (3).jpg",
+        "Brown Spot/Brown_spot  (4).jpg"
+      ]
+    },
+    {
+      "group_id": 329,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (34).jpg",
+        "Brown Spot/Brown_spot  (35).jpg"
+      ]
+    },
+    {
+      "group_id": 330,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (36).jpg",
+        "Brown Spot/Brown_spot  (37).jpg"
+      ]
+    },
+    {
+      "group_id": 331,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (38).jpg",
+        "Brown Spot/Brown_spot  (39).jpg"
+      ]
+    },
+    {
+      "group_id": 332,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (40).jpg",
+        "Brown Spot/Brown_spot  (41).jpg",
+        "Brown Spot/Brown_spot  (42).jpg"
+      ]
+    },
+    {
+      "group_id": 333,
+      "size": 4,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (43).jpg",
+        "Brown Spot/Brown_spot  (44).jpg",
+        "Brown Spot/Brown_spot  (45).jpg",
+        "Brown Spot/Brown_spot  (47).jpg"
+      ]
+    },
+    {
+      "group_id": 334,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (46).jpg",
+        "Brown Spot/Brown_spot  (48).jpg"
+      ]
+    },
+    {
+      "group_id": 335,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (49).jpg",
+        "Brown Spot/Brown_spot  (50).jpg",
+        "Brown Spot/Brown_spot  (51).jpg"
+      ]
+    },
+    {
+      "group_id": 336,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (5).jpg",
+        "Brown Spot/Brown_spot  (6).jpg",
+        "Brown Spot/Brown_spot  (7).jpg"
+      ]
+    },
+    {
+      "group_id": 337,
+      "size": 5,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (52).jpg",
+        "Brown Spot/Brown_spot  (53).jpg",
+        "Brown Spot/Brown_spot  (54).jpg",
+        "Brown Spot/Brown_spot  (55).jpg",
+        "Brown Spot/Brown_spot  (56).jpg"
+      ]
+    },
+    {
+      "group_id": 339,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (58).jpg",
+        "Brown Spot/Brown_spot  (59).jpg"
+      ]
+    },
+    {
+      "group_id": 340,
+      "size": 3,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (60).jpg",
+        "Brown Spot/Brown_spot  (61).jpg",
+        "Brown Spot/Brown_spot  (63).jpg"
+      ]
+    },
+    {
+      "group_id": 342,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (64).jpg",
+        "Brown Spot/Brown_spot  (65).jpg"
+      ]
+    },
+    {
+      "group_id": 343,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (66).jpg",
+        "Brown Spot/Brown_spot  (68).jpg"
+      ]
+    },
+    {
+      "group_id": 348,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (72).jpg",
+        "Brown Spot/Brown_spot  (73).jpg"
+      ]
+    },
+    {
+      "group_id": 350,
+      "size": 5,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (75).jpg",
+        "Brown Spot/Brown_spot  (76).jpg",
+        "Brown Spot/Brown_spot  (77).jpg",
+        "Brown Spot/Brown_spot  (78).jpg",
+        "Brown Spot/Brown_spot  (79).jpg"
+      ]
+    },
+    {
+      "group_id": 351,
+      "size": 2,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (8).jpg",
+        "Brown Spot/Brown_spot  (9).jpg"
+      ]
+    },
+    {
+      "group_id": 352,
+      "size": 6,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (80).jpg",
+        "Brown Spot/Brown_spot  (81).jpg",
+        "Brown Spot/Brown_spot  (82).jpg",
+        "Brown Spot/Brown_spot  (83).jpg",
+        "Brown Spot/Brown_spot  (84).jpg",
+        "Brown Spot/Brown_spot  (85).jpg"
+      ]
+    },
+    {
+      "group_id": 353,
+      "size": 8,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (86).jpg",
+        "Brown Spot/Brown_spot  (87).jpg",
+        "Brown Spot/Brown_spot  (88).jpg",
+        "Brown Spot/Brown_spot  (89).jpg",
+        "Brown Spot/Brown_spot  (90).jpg",
+        "Brown Spot/Brown_spot  (91).jpg",
+        "Brown Spot/Brown_spot  (92).jpg",
+        "Brown Spot/Brown_spot  (93).jpg"
+      ]
+    },
+    {
+      "group_id": 354,
+      "size": 5,
+      "classes": [
+        "Brown Spot"
+      ],
+      "files": [
+        "Brown Spot/Brown_spot  (94).jpg",
+        "Brown Spot/Brown_spot  (95).jpg",
+        "Brown Spot/Brown_spot  (96).jpg",
+        "Brown Spot/Brown_spot  (97).jpg",
+        "Brown Spot/Brown_spot  (98).jpg"
+      ]
+    },
+    {
+      "group_id": 423,
+      "size": 6,
+      "classes": [
+        "Healthy Rice Leaf"
+      ],
+      "files": [
+        "Healthy Rice Leaf/Healthy_rice_leaf  (18).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (19).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (44).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (75).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (76).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (77).jpg"
+      ]
+    },
+    {
+      "group_id": 439,
+      "size": 2,
+      "classes": [
+        "Healthy Rice Leaf"
+      ],
+      "files": [
+        "Healthy Rice Leaf/Healthy_rice_leaf  (33).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (34).jpg"
+      ]
+    },
+    {
+      "group_id": 477,
+      "size": 2,
+      "classes": [
+        "Healthy Rice Leaf"
+      ],
+      "files": [
+        "Healthy Rice Leaf/Healthy_rice_leaf  (72).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (73).jpg"
+      ]
+    },
+    {
+      "group_id": 480,
+      "size": 3,
+      "classes": [
+        "Healthy Rice Leaf"
+      ],
+      "files": [
+        "Healthy Rice Leaf/Healthy_rice_leaf  (79).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (80).jpg",
+        "Healthy Rice Leaf/Healthy_rice_leaf  (81).jpg"
+      ]
+    },
+    {
+      "group_id": 503,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (100).jpg",
+        "Leaf Blast/Leaf_blast  (99).jpg"
+      ]
+    },
+    {
+      "group_id": 517,
+      "size": 3,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (113).jpg",
+        "Leaf Blast/Leaf_blast  (114).jpg",
+        "Leaf Blast/Leaf_blast  (115).jpg"
+      ]
+    },
+    {
+      "group_id": 531,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (128).jpg",
+        "Leaf Blast/Leaf_blast  (129).jpg"
+      ]
+    },
+    {
+      "group_id": 534,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (131).jpg",
+        "Leaf Blast/Leaf_blast  (132).jpg"
+      ]
+    },
+    {
+      "group_id": 540,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (139).jpg",
+        "Leaf Blast/Leaf_blast  (140).jpg"
+      ]
+    },
+    {
+      "group_id": 553,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (160).jpg",
+        "Leaf Blast/Leaf_blast  (285).jpg"
+      ]
+    },
+    {
+      "group_id": 561,
+      "size": 4,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (173).jpg",
+        "Leaf Blast/Leaf_blast  (175).jpg",
+        "Leaf Blast/Leaf_blast  (177).jpg",
+        "Leaf Blast/Leaf_blast  (179).jpg"
+      ]
+    },
+    {
+      "group_id": 563,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (182).jpg",
+        "Leaf Blast/Leaf_blast  (184).jpg"
+      ]
+    },
+    {
+      "group_id": 565,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (186).jpg",
+        "Leaf Blast/Leaf_blast  (187).jpg"
+      ]
+    },
+    {
+      "group_id": 608,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (227).jpg",
+        "Leaf Blast/Leaf_blast  (228).jpg"
+      ]
+    },
+    {
+      "group_id": 612,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (232).jpg",
+        "Leaf Blast/Leaf_blast  (233).jpg"
+      ]
+    },
+    {
+      "group_id": 614,
+      "size": 3,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (235).jpg",
+        "Leaf Blast/Leaf_blast  (236).jpg",
+        "Leaf Blast/Leaf_blast  (237).jpg"
+      ]
+    },
+    {
+      "group_id": 616,
+      "size": 3,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (239).jpg",
+        "Leaf Blast/Leaf_blast  (240).jpg",
+        "Leaf Blast/Leaf_blast  (241).jpg"
+      ]
+    },
+    {
+      "group_id": 619,
+      "size": 4,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (244).jpg",
+        "Leaf Blast/Leaf_blast  (245).jpg",
+        "Leaf Blast/Leaf_blast  (246).jpg",
+        "Leaf Blast/Leaf_blast  (247).jpg"
+      ]
+    },
+    {
+      "group_id": 620,
+      "size": 4,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (248).jpg",
+        "Leaf Blast/Leaf_blast  (249).jpg",
+        "Leaf Blast/Leaf_blast  (250).jpg",
+        "Leaf Blast/Leaf_blast  (251).jpg"
+      ]
+    },
+    {
+      "group_id": 622,
+      "size": 6,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (252).jpg",
+        "Leaf Blast/Leaf_blast  (41).jpg",
+        "Leaf Blast/Leaf_blast  (42).jpg",
+        "Leaf Blast/Leaf_blast  (43).jpg",
+        "Leaf Blast/Leaf_blast  (44).jpg",
+        "Leaf Blast/Leaf_blast  (45).jpg"
+      ]
+    },
+    {
+      "group_id": 634,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (263).jpg",
+        "Leaf Blast/Leaf_blast  (264).jpg"
+      ]
+    },
+    {
+      "group_id": 645,
+      "size": 3,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (274).jpg",
+        "Leaf Blast/Leaf_blast  (275).jpg",
+        "Leaf Blast/Leaf_blast  (276).jpg"
+      ]
+    },
+    {
+      "group_id": 659,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (297).jpg",
+        "Leaf Blast/Leaf_blast  (298).jpg"
+      ]
+    },
+    {
+      "group_id": 661,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (3).jpg",
+        "Leaf Blast/Leaf_blast  (4).jpg"
+      ]
+    },
+    {
+      "group_id": 669,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (31).jpg",
+        "Leaf Blast/Leaf_blast  (32).jpg"
+      ]
+    },
+    {
+      "group_id": 674,
+      "size": 4,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (37).jpg",
+        "Leaf Blast/Leaf_blast  (38).jpg",
+        "Leaf Blast/Leaf_blast  (39).jpg",
+        "Leaf Blast/Leaf_blast  (40).jpg"
+      ]
+    },
+    {
+      "group_id": 706,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (74).jpg",
+        "Leaf Blast/Leaf_blast  (75).jpg"
+      ]
+    },
+    {
+      "group_id": 714,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (82).jpg",
+        "Leaf Blast/Leaf_blast  (83).jpg"
+      ]
+    },
+    {
+      "group_id": 723,
+      "size": 2,
+      "classes": [
+        "Leaf Blast"
+      ],
+      "files": [
+        "Leaf Blast/Leaf_blast  (91).jpg",
+        "Leaf Blast/Leaf_blast  (93).jpg"
+      ]
+    },
+    {
+      "group_id": 735,
+      "size": 3,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (103).jpg",
+        "Leaf scald/Leaf_scald  (104).jpg",
+        "Leaf scald/Leaf_scald  (105).jpg"
+      ]
+    },
+    {
+      "group_id": 738,
+      "size": 3,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (108).jpg",
+        "Leaf scald/Leaf_scald  (109).jpg",
+        "Leaf scald/Leaf_scald  (110).jpg"
+      ]
+    },
+    {
+      "group_id": 742,
+      "size": 2,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (113).jpg",
+        "Leaf scald/Leaf_scald  (114).jpg"
+      ]
+    },
+    {
+      "group_id": 743,
+      "size": 10,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (115).jpg",
+        "Leaf scald/Leaf_scald  (116).jpg",
+        "Leaf scald/Leaf_scald  (117).jpg",
+        "Leaf scald/Leaf_scald  (118).jpg",
+        "Leaf scald/Leaf_scald  (119).jpg",
+        "Leaf scald/Leaf_scald  (120).jpg",
+        "Leaf scald/Leaf_scald  (121).jpg",
+        "Leaf scald/Leaf_scald  (122).jpg",
+        "Leaf scald/Leaf_scald  (13).jpg",
+        "Leaf scald/Leaf_scald  (14).jpg"
+      ]
+    },
+    {
+      "group_id": 796,
+      "size": 4,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (171).jpg",
+        "Leaf scald/Leaf_scald  (172).jpg",
+        "Leaf scald/Leaf_scald  (83).jpg",
+        "Leaf scald/Leaf_scald  (84).jpg"
+      ]
+    },
+    {
+      "group_id": 800,
+      "size": 3,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (176).jpg",
+        "Leaf scald/Leaf_scald  (177).jpg",
+        "Leaf scald/Leaf_scald  (178).jpg"
+      ]
+    },
+    {
+      "group_id": 854,
+      "size": 2,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (56).jpg",
+        "Leaf scald/Leaf_scald  (57).jpg"
+      ]
+    },
+    {
+      "group_id": 867,
+      "size": 2,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (69).jpg",
+        "Leaf scald/Leaf_scald  (70).jpg"
+      ]
+    },
+    {
+      "group_id": 872,
+      "size": 3,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (74).jpg",
+        "Leaf scald/Leaf_scald  (75).jpg",
+        "Leaf scald/Leaf_scald  (76).jpg"
+      ]
+    },
+    {
+      "group_id": 880,
+      "size": 2,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (85).jpg",
+        "Leaf scald/Leaf_scald  (86).jpg"
+      ]
+    },
+    {
+      "group_id": 885,
+      "size": 2,
+      "classes": [
+        "Leaf scald"
+      ],
+      "files": [
+        "Leaf scald/Leaf_scald  (90).jpg",
+        "Leaf scald/Leaf_scald  (92).jpg"
+      ]
+    },
+    {
+      "group_id": 982,
+      "size": 3,
+      "classes": [
+        "Narrow Brown Leaf Spot"
+      ],
+      "files": [
+        "Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (73).jpg",
+        "Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (74).jpg",
+        "Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (75).jpg"
+      ]
+    },
+    {
+      "group_id": 1009,
+      "size": 5,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (1).jpg",
+        "Rice Hispa/Rice_hispa  (100).jpg",
+        "Rice Hispa/Rice_hispa  (101).jpg",
+        "Rice Hispa/Rice_hispa  (2).jpg",
+        "Rice Hispa/Rice_hispa  (99).jpg"
+      ]
+    },
+    {
+      "group_id": 1011,
+      "size": 4,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (102).jpg",
+        "Rice Hispa/Rice_hispa  (103).jpg",
+        "Rice Hispa/Rice_hispa  (104).jpg",
+        "Rice Hispa/Rice_hispa  (106).jpg"
+      ]
+    },
+    {
+      "group_id": 1013,
+      "size": 3,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (107).jpg",
+        "Rice Hispa/Rice_hispa  (108).jpg",
+        "Rice Hispa/Rice_hispa  (109).jpg"
+      ]
+    },
+    {
+      "group_id": 1016,
+      "size": 4,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (111).jpg",
+        "Rice Hispa/Rice_hispa  (112).jpg",
+        "Rice Hispa/Rice_hispa  (113).jpg",
+        "Rice Hispa/Rice_hispa  (114).jpg"
+      ]
+    },
+    {
+      "group_id": 1018,
+      "size": 2,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (116).jpg",
+        "Rice Hispa/Rice_hispa  (117).jpg"
+      ]
+    },
+    {
+      "group_id": 1019,
+      "size": 5,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (118).jpg",
+        "Rice Hispa/Rice_hispa  (119).jpg",
+        "Rice Hispa/Rice_hispa  (120).jpg",
+        "Rice Hispa/Rice_hispa  (121).jpg",
+        "Rice Hispa/Rice_hispa  (6).jpg"
+      ]
+    },
+    {
+      "group_id": 1021,
+      "size": 3,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (122).jpg",
+        "Rice Hispa/Rice_hispa  (7).jpg",
+        "Rice Hispa/Rice_hispa  (8).jpg"
+      ]
+    },
+    {
+      "group_id": 1036,
+      "size": 2,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (136).jpg",
+        "Rice Hispa/Rice_hispa  (137).jpg"
+      ]
+    },
+    {
+      "group_id": 1148,
+      "size": 4,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (45).jpg",
+        "Rice Hispa/Rice_hispa  (46).jpg",
+        "Rice Hispa/Rice_hispa  (64).jpg",
+        "Rice Hispa/Rice_hispa  (87).jpg"
+      ]
+    },
+    {
+      "group_id": 1186,
+      "size": 2,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (84).jpg",
+        "Rice Hispa/Rice_hispa  (85).jpg"
+      ]
+    },
+    {
+      "group_id": 1188,
+      "size": 2,
+      "classes": [
+        "Rice Hispa"
+      ],
+      "files": [
+        "Rice Hispa/Rice_hispa  (88).jpg",
+        "Rice Hispa/Rice_hispa  (90).jpg"
+      ]
+    },
+    {
+      "group_id": 1206,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (105).jpg",
+        "Sheath Blight/Sheath_blight  (33).jpg"
+      ]
+    },
+    {
+      "group_id": 1239,
+      "size": 3,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (135).jpg",
+        "Sheath Blight/Sheath_blight  (136).jpg",
+        "Sheath Blight/Sheath_blight  (137).jpg"
+      ]
+    },
+    {
+      "group_id": 1248,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (145).jpg",
+        "Sheath Blight/Sheath_blight  (5).jpg"
+      ]
+    },
+    {
+      "group_id": 1266,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (161).jpg",
+        "Sheath Blight/Sheath_blight  (162).jpg"
+      ]
+    },
+    {
+      "group_id": 1267,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (163).jpg",
+        "Sheath Blight/Sheath_blight  (49).jpg"
+      ]
+    },
+    {
+      "group_id": 1283,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (178).jpg",
+        "Sheath Blight/Sheath_blight  (179).jpg"
+      ]
+    },
+    {
+      "group_id": 1412,
+      "size": 2,
+      "classes": [
+        "Sheath Blight"
+      ],
+      "files": [
+        "Sheath Blight/Sheath_blight  (54).jpg",
+        "Sheath Blight/Sheath_blight  (55).jpg"
+      ]
+    }
+  ],
+  "split_totals": {
+    "train": 1156,
+    "validation": 249,
+    "test": 246
+  },
+  "split_class_counts": {
+    "train": {
+      "Bacterial Leaf Blight": 125,
+      "Brown Spot": 182,
+      "Healthy Rice Leaf": 108,
+      "Leaf Blast": 189,
+      "Leaf scald": 132,
+      "Narrow Brown Leaf Spot": 82,
+      "Rice Hispa": 151,
+      "Sheath Blight": 187
+    },
+    "validation": {
+      "Bacterial Leaf Blight": 27,
+      "Brown Spot": 39,
+      "Healthy Rice Leaf": 23,
+      "Leaf Blast": 41,
+      "Leaf scald": 29,
+      "Narrow Brown Leaf Spot": 18,
+      "Rice Hispa": 32,
+      "Sheath Blight": 40
+    },
+    "test": {
+      "Bacterial Leaf Blight": 27,
+      "Brown Spot": 39,
+      "Healthy Rice Leaf": 23,
+      "Leaf Blast": 40,
+      "Leaf scald": 28,
+      "Narrow Brown Leaf Spot": 17,
+      "Rice Hispa": 32,
+      "Sheath Blight": 40
+    }
+  },
+  "peak_memory_mb": 197.0
+}

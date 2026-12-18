@@ -1,0 +1,41 @@
+{
+  "preferred_model": "finetuned",
+  "selection_criterion": "validation_macro_f1",
+  "improved_over_baseline_validation": true,
+  "validation": {
+    "baseline_best_epoch": 5,
+    "baseline_val_accuracy": 0.6466,
+    "baseline_val_macro_f1": 0.6404,
+    "baseline_val_loss": 1.0794,
+    "finetuned_best_epoch": 3,
+    "finetuned_val_accuracy": 0.6747,
+    "finetuned_val_macro_f1": 0.6702,
+    "finetuned_val_loss": 1.0482,
+    "val_macro_f1_delta": 0.0298
+  },
+  "test": {
+    "test_samples": 246,
+    "baseline": {
+      "accuracy": 0.6748,
+      "macro_precision": 0.6659,
+      "macro_recall": 0.6617,
+      "macro_f1": 0.6604,
+      "weighted_f1": 0.6771,
+      "test_loss": 1.0285
+    },
+    "finetuned": {
+      "accuracy": 0.6789,
+      "macro_precision": 0.6813,
+      "macro_recall": 0.6789,
+      "macro_f1": 0.6726,
+      "weighted_f1": 0.6821,
+      "test_loss": 0.9553
+    },
+    "deltas": {
+      "accuracy_delta": 0.0041,
+      "macro_f1_delta": 0.0122,
+      "weighted_f1_delta": 0.005,
+      "test_loss_delta": -0.0732
+    }
+  }
+}

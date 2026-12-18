@@ -1,0 +1,54 @@
+{
+  "model_name": "KrishiNova Rice Leaf Disease MobileNetV2",
+  "model_architecture": "mobilenet_v2",
+  "pretrained_weights": "MobileNet_V2_Weights.IMAGENET1K_V1",
+  "model_version": "1.0.0",
+  "trained_at": "2026-12-11T18:26:35.297066+00:00",
+  "device": "cpu",
+  "cuda_used": false,
+  "training_stage": "head_only_frozen_backbone",
+  "best_epoch": 5,
+  "training_duration_sec": 160.5,
+  "peak_memory_mb": 486.18,
+  "hyperparameters": {
+    "image_size": [
+      160,
+      160
+    ],
+    "batch_size": 8,
+    "num_workers": 0,
+    "pin_memory": false,
+    "epochs": 5,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "scheduler": "CosineAnnealingLR",
+    "seed": 42,
+    "class_weighted_loss": true
+  },
+  "dataset": {
+    "name": "RiceyLeafDisease",
+    "doi": "10.17632/t46kkgh2yw.1",
+    "license": "CC BY 4.0",
+    "train_samples": 1156,
+    "validation_samples": 249,
+    "test_samples": 246,
+    "num_classes": 8,
+    "classes": [
+      "Bacterial Leaf Blight",
+      "Brown Spot",
+      "Healthy Rice Leaf",
+      "Leaf Blast",
+      "Leaf scald",
+      "Narrow Brown Leaf Spot",
+      "Rice Hispa",
+      "Sheath Blight"
+    ]
+  },
+  "limitations": [
+    "Trained only on 1,156 images (1,651 total retained after deduplication) from RiceyLeafDisease (Sirajganj & Pabna, Bangladesh, July-October 2023).",
+    "Class imbalance exists across the 8 classes (e.g., 82 training images for Narrow Brown Leaf Spot vs. 189 for Leaf Blast); compensated only via inverse-frequency loss weights.",
+    "Validation and test splits have small minority-class counts (17-23 images), so per-class metrics carry higher sampling variance.",
+    "Images were pre-resized with black letterbox padding to 160x160; real-world field generalization outside similar smartphone framing and geographic/lighting conditions is not established by this dataset alone."
+  ]
+}

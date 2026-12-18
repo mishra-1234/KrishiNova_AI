@@ -1,0 +1,443 @@
+{
+  "info": {
+    "name": "KrishiNova AI Backend API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Complete Postman collection for KrishiNova AI Spring Boot backend. Configure collection variables baseUrl, farmerToken, and adminToken."
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "farmerToken", "value": "" },
+    { "key": "adminToken", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register Farmer",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Demo Farmer\",\n  \"email\": \"farmer@example.com\",\n  \"phone\": \"9876543210\",\n  \"password\": \"<ENTER_PASSWORD>\",\n  \"state\": \"Odisha\",\n  \"district\": \"Ganjam\",\n  \"village\": \"Brahmapur\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": "{{baseUrl}}/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"farmer@example.com\",\n  \"password\": \"<ENTER_PASSWORD>\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Auth Profile",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/auth/profile"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Farmer Profile & Farms",
+      "item": [
+        {
+          "name": "Get Farmer Profile",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/farmer/profile"
+          }
+        },
+        {
+          "name": "Update Farmer Profile",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/farmer/profile",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fullName\": \"Demo Farmer Updated\",\n  \"phone\": \"9876543210\",\n  \"state\": \"Odisha\",\n  \"district\": \"Khordha\",\n  \"village\": \"Jatni\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Farm",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/farms",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmName\": \"Green Valley\",\n  \"landArea\": 3.5,\n  \"landUnit\": \"ACRE\",\n  \"soilType\": \"ALLUVIAL\",\n  \"irrigationType\": \"CANAL\",\n  \"state\": \"Odisha\",\n  \"district\": \"Ganjam\",\n  \"village\": \"Brahmapur\"\n}"
+            }
+          }
+        },
+        {
+          "name": "List My Farms",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/farms"
+          }
+        },
+        {
+          "name": "Get Farm By Id",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/farms/1"
+          }
+        },
+        {
+          "name": "Update Farm",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/farms/1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmName\": \"Green Valley North\",\n  \"landArea\": 4.0,\n  \"landUnit\": \"ACRE\",\n  \"soilType\": \"LOAMY\",\n  \"irrigationType\": \"DRIP\",\n  \"state\": \"Odisha\",\n  \"district\": \"Ganjam\",\n  \"village\": \"Brahmapur\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Delete Farm",
+          "request": {
+            "method": "DELETE",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/farms/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "Dashboard",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
+            "url": "{{baseUrl}}/api/admin/dashboard"
+          }
+        },
+        {
+          "name": "List All Users",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
+            "url": "{{baseUrl}}/api/admin/users"
+          }
+        },
+        {
+          "name": "Get User By Id",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
+            "url": "{{baseUrl}}/api/admin/users/1"
+          }
+        },
+        {
+          "name": "Update User Status",
+          "request": {
+            "method": "PUT",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{adminToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/admin/users/1/status",
+            "body": { "mode": "raw", "raw": "{\n  \"active\": true\n}" }
+          }
+        },
+        {
+          "name": "List All Farms",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
+            "url": "{{baseUrl}}/api/admin/farms?page=0&size=20"
+          }
+        },
+        {
+          "name": "Get Farm By Id (Admin)",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{adminToken}}" }],
+            "url": "{{baseUrl}}/api/admin/farms/1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Soil & Crops",
+      "item": [
+        {
+          "name": "Create Soil Record",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/soil",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"soilType\": \"ALLUVIAL\",\n  \"phValue\": 6.5,\n  \"nitrogen\": 75,\n  \"phosphorus\": 40,\n  \"potassium\": 42,\n  \"organicCarbon\": 0.65,\n  \"electricalConductivity\": 0.35,\n  \"moisture\": 32.0\n}"
+            }
+          }
+        },
+        {
+          "name": "List Soil Records",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/soil"
+          }
+        },
+        {
+          "name": "List Crops",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/crops"
+          }
+        },
+        {
+          "name": "Create Crop Cycle",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/crop-cycles",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"cropId\": 1,\n  \"sowingDate\": \"2026-07-01\",\n  \"expectedHarvestDate\": \"2026-10-29\",\n  \"cultivatedArea\": 2.5,\n  \"status\": \"SOWN\",\n  \"expectedYield\": 45.0\n}"
+            }
+          }
+        },
+        {
+          "name": "List Crop Cycles",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/crop-cycles"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Advisory & AI",
+      "item": [
+        {
+          "name": "Recommend Crop",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/recommendations/crop",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"soilPh\": 6.4,\n  \"nitrogen\": 80,\n  \"phosphorus\": 40,\n  \"potassium\": 40,\n  \"temperature\": 28,\n  \"humidity\": 75,\n  \"rainfall\": 950,\n  \"season\": \"KHARIF\",\n  \"irrigationAvailable\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "Predict Yield",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/yield/predict",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"cropId\": 1,\n  \"cultivatedArea\": 2.5,\n  \"soilPh\": 6.4,\n  \"nitrogen\": 80,\n  \"phosphorus\": 40,\n  \"potassium\": 40,\n  \"rainfall\": 950,\n  \"temperature\": 28,\n  \"irrigationType\": \"CANAL\",\n  \"fertilizerUsageKgPerAcre\": 50,\n  \"sowingDate\": \"2026-07-01\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Detect Disease (Multipart)",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/disease/detect",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                { "key": "image", "type": "file", "src": "" },
+                { "key": "farmId", "type": "text", "value": "1" },
+                { "key": "cropName", "type": "text", "value": "Rice" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Recommend Fertilizer",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/fertilizer/recommend",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"cropName\": \"Rice\",\n  \"nitrogen\": 45,\n  \"phosphorus\": 35,\n  \"potassium\": 35,\n  \"soilPh\": 6.4,\n  \"cultivatedArea\": 2.5\n}"
+            }
+          }
+        },
+        {
+          "name": "Recommend Irrigation",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/irrigation/recommend",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"cropName\": \"Rice\",\n  \"soilType\": \"ALLUVIAL\",\n  \"soilMoisture\": 28,\n  \"temperature\": 31,\n  \"humidity\": 65,\n  \"rainfall\": 5,\n  \"cultivatedArea\": 2.5,\n  \"irrigationType\": \"CANAL\"\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Weather, Mandi, Planner, Finance, Schemes, Notifications, Reports, Assistant",
+      "item": [
+        {
+          "name": "Current Weather",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/weather/current?location=Bhubaneswar"
+          }
+        },
+        {
+          "name": "Mandi Prices",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/mandi/prices?crop=Rice&state=Odisha"
+          }
+        },
+        {
+          "name": "Create Planner Activity",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/planner/activities",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"title\": \"Apply basal fertilizer\",\n  \"description\": \"Apply NPK basal dose\",\n  \"activityType\": \"FERTILIZER_APPLICATION\",\n  \"scheduledDate\": \"2026-07-05\",\n  \"priority\": \"HIGH\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Expense",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/finance/expenses",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"category\": \"SEEDS\",\n  \"amount\": 2500.00,\n  \"expenseDate\": \"2026-07-01\",\n  \"description\": \"Certified paddy seed\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Create Income",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/finance/income",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"farmId\": 1,\n  \"amount\": 18500.00,\n  \"quantity\": 10.0,\n  \"saleDate\": \"2026-11-05\",\n  \"description\": \"Paddy harvest sale\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Finance Summary",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/finance/summary"
+          }
+        },
+        {
+          "name": "List Schemes",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/schemes"
+          }
+        },
+        {
+          "name": "List Notifications",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/notifications"
+          }
+        },
+        {
+          "name": "Farm Summary Report",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{farmerToken}}" }],
+            "url": "{{baseUrl}}/api/reports/farm-summary"
+          }
+        },
+        {
+          "name": "Assistant Chat",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Authorization", "value": "Bearer {{farmerToken}}" },
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "url": "{{baseUrl}}/api/assistant/chat",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"When should I schedule soil testing?\",\n  \"language\": \"en\"\n}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

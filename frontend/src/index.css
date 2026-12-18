@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-deep: #164E4A;
+  --color-terracotta: #C47752;
+  --color-sand: #D8C39A;
+  --color-herb: #657C52;
+  --color-wheat-cream: #E8DCC4;
+  --color-charcoal-soil: #373B32;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Manrope", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #373B32;
+    background-color: #E8DCC4;
+  }
+
+  body {
+    background-color: #E8DCC4;
+    background-image:
+      radial-gradient(at 14% 10%, rgba(101, 124, 82, 0.16) 0px, transparent 50%),
+      radial-gradient(at 88% 85%, rgba(196, 119, 82, 0.12) 0px, transparent 52%);
+    color: #373B32;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: #164E4A;
+  }
+}
+
+/* Warm Wheat-Cream & Sand Cards — avoiding plain white dominant backgrounds */
+.kn-card {
+  background-color: #F2E9D6;
+  background-image: linear-gradient(180deg, rgba(246, 239, 224, 0.78) 0%, rgba(232, 220, 196, 0.62) 100%);
+  border: 1px solid #D8C39A;
+  border-radius: 1.125rem;
+  box-shadow: 0 2px 6px rgba(55, 59, 50, 0.05), 0 12px 26px -14px rgba(55, 59, 50, 0.18);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.kn-card-olive {
+  background-color: #DFDFC8;
+  border: 1px solid #B7C2A8;
+  border-radius: 1.125rem;
+  box-shadow: 0 2px 6px rgba(55, 59, 50, 0.05);
+}
+
+.kn-card-soil {
+  background-color: #373B32;
+  border: 1px solid #657C52;
+  border-radius: 1.125rem;
+  color: #E8DCC4;
+  box-shadow: 0 12px 28px -12px rgba(22, 78, 74, 0.35);
+}
+
+.kn-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid #C5AE82;
+  background-color: #F6EFE0;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  color: #373B32;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+
+.kn-input::placeholder {
+  color: #6B7062;
+}
+
+.kn-input:focus {
+  outline: none;
+  background-color: #FAF4E8;
+  border-color: #164E4A;
+  box-shadow: 0 0 0 3px rgba(196, 119, 82, 0.24);
+}
+
+.kn-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #C47752;
+  color: #FBF6EC;
+  border: 1px solid #A95F3C;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  box-shadow: 0 4px 12px -4px rgba(55, 59, 50, 0.32);
+  transition: background-color 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
+  cursor: pointer;
+}
+
+.kn-btn-primary:hover:not(:disabled) {
+  background-color: #B46540;
+  box-shadow: 0 6px 16px -4px rgba(55, 59, 50, 0.42);
+}
+
+.kn-btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.kn-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.kn-btn-forest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #164E4A;
+  color: #E8DCC4;
+  border: 1px solid #103B38;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  transition: background-color 0.18s ease, transform 0.12s ease;
+  cursor: pointer;
+}
+
+.kn-btn-forest:hover:not(:disabled) {
+  background-color: #1D615C;
+}
+
+.kn-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  background-color: #D8C39A;
+  color: #164E4A;
+  border: 1px solid #BEA77B;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+  cursor: pointer;
+}
+
+.kn-btn-secondary:hover:not(:disabled) {
+  background-color: #CEB586;
+  border-color: #657C52;
+}
+
+.kn-grain-pattern {
+  background-image: radial-gradient(rgba(101, 124, 82, 0.11) 1px, transparent 1px),
+    radial-gradient(rgba(22, 78, 74, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.kn-table-head {
+  background-color: #D8C39A;
+  color: #373B32;
+  border-bottom: 1px solid #BFA87C;
+}

@@ -1,0 +1,1157 @@
+image_path,label,split
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (10).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (100).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (101).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (106).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (107).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (108).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (109).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (11).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (111).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (112).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (114).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (115).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (116).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (118).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (119).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (120).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (122).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (124).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (125).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (126).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (127).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (128).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (129).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (13).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (130).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (131).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (134).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (136).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (137).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (138).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (14).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (141).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (144).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (147).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (148).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (149).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (15).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (151).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (152).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (153).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (154).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (155).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (156).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (157).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (160).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (161).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (162).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (163).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (164).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (166).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (167).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (168).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (169).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (17).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (170).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (171).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (172).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (173).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (174).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (177).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (18).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (19).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (20).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (21).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (22).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (24).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (25).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (27).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (28).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (29).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (3).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (30).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (31).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (35).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (36).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (37).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (38).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (39).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (4).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (41).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (42).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (43).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (44).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (45).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (47).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (50).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (51).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (52).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (53).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (54).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (55).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (56).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (57).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (58).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (59).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (6).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (61).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (62).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (63).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (64).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (67).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (68).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (70).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (71).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (72).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (73).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (74).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (77).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (79).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (81).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (82).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (84).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (85).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (86).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (89).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (9).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (90).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (91).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (92).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (93).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (94).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (95).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (96).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (97).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Bacterial Leaf Blight/Bacterial_leaf_Blight  (99).jpg,Bacterial Leaf Blight,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (1).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (100).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (101).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (102).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (103).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (104).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (105).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (106).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (107).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (110).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (116).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (117).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (118).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (119).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (12).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (120).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (121).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (122).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (124).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (126).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (127).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (128).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (129).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (13).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (131).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (132).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (134).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (135).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (136).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (137).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (14).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (140).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (142).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (146).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (149).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (15).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (150).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (151).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (156).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (157).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (16).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (160).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (162).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (163).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (168).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (17).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (176).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (178).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (179).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (180).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (182).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (183).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (184).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (186).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (187).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (188).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (189).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (19).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (190).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (193).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (194).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (195).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (197).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (199).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (2).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (200).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (203).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (205).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (206).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (207).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (208).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (21).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (210).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (211).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (212).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (213).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (215).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (216).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (218).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (219).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (22).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (220).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (221).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (222).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (225).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (226).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (227).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (229).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (23).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (230).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (231).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (232).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (233).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (234).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (237).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (239).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (24).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (240).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (241).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (242).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (243).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (245).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (249).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (25).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (251).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (254).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (255).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (256).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (257).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (258).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (259).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (26).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (260).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (265).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (266).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (27).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (28).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (29).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (3).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (30).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (33).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (34).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (35).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (36).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (37).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (38).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (39).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (4).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (40).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (41).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (42).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (43).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (44).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (45).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (46).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (47).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (48).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (49).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (5).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (50).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (51).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (52).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (53).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (54).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (55).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (56).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (58).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (59).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (6).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (60).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (61).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (62).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (63).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (64).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (65).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (66).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (68).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (7).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (70).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (71).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (72).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (73).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (75).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (76).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (77).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (78).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (79).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (8).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (86).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (87).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (88).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (89).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (9).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (90).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (91).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (92).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (93).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (94).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (95).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (96).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (97).jpg,Brown Spot,train
+data/processed/rice_disease/train/Brown Spot/Brown_spot  (98).jpg,Brown Spot,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (1).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (10).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (100).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (101).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (102).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (103).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (105).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (106).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (108).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (11).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (110).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (111).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (112).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (113).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (114).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (115).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (117).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (118).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (119).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (12).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (121).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (122).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (123).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (124).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (125).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (126).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (127).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (129).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (13).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (130).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (132).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (134).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (135).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (136).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (137).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (138).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (139).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (14).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (140).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (141).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (142).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (143).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (144).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (145).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (148).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (150).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (151).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (152).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (155).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (156).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (157).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (16).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (17).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (18).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (19).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (2).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (20).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (21).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (22).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (23).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (25).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (29).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (3).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (37).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (38).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (40).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (41).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (44).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (46).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (47).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (48).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (51).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (52).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (54).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (55).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (56).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (57).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (58).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (59).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (6).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (60).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (61).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (63).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (66).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (68).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (69).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (7).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (72).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (73).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (74).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (75).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (76).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (77).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (78).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (82).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (83).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (84).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (85).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (87).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (89).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (90).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (91).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (92).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (93).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (94).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (97).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (98).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Healthy Rice Leaf/Healthy_rice_leaf  (99).jpg,Healthy Rice Leaf,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (10).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (100).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (101).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (102).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (104).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (106).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (107).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (109).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (11).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (111).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (112).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (113).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (114).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (115).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (116).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (118).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (119).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (12).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (121).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (122).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (123).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (125).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (126).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (128).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (129).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (13).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (131).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (132).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (133).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (135).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (139).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (140).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (145).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (147).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (15).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (151).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (152).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (154).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (158).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (160).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (161).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (165).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (169).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (171).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (181).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (182).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (184).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (185).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (186).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (187).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (190).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (191).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (192).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (193).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (194).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (195).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (196).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (197).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (198).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (199).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (2).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (200).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (201).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (203).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (204).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (205).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (206).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (207).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (208).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (211).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (212).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (213).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (214).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (215).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (216).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (217).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (218).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (219).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (220).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (221).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (222).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (223).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (224).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (225).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (227).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (228).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (230).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (232).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (233).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (235).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (236).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (237).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (238).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (239).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (240).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (241).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (243).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (244).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (245).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (246).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (247).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (248).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (249).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (250).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (251).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (252).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (253).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (254).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (256).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (258).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (261).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (262).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (263).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (264).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (265).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (269).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (27).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (270).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (274).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (275).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (276).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (28).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (281).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (282).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (285).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (29).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (290).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (292).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (294).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (295).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (297).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (298).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (299).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (3).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (30).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (300).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (303).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (304).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (305).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (31).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (32).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (34).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (36).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (4).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (41).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (42).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (43).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (44).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (45).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (46).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (48).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (51).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (52).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (53).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (54).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (56).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (57).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (58).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (6).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (60).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (62).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (66).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (67).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (68).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (7).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (72).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (73).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (74).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (75).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (76).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (77).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (78).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (8).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (82).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (83).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (84).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (85).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (86).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (87).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (89).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (9).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (90).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (91).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (92).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (93).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (95).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (97).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (98).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf Blast/Leaf_blast  (99).jpg,Leaf Blast,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (10).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (101).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (102).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (103).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (104).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (105).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (108).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (109).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (11).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (110).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (112).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (113).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (114).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (115).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (116).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (117).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (118).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (119).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (12).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (120).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (121).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (122).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (123).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (124).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (126).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (127).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (128).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (129).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (13).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (132).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (133).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (135).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (136).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (138).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (139).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (14).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (140).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (141).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (142).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (144).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (145).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (148).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (149).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (15).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (150).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (151).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (152).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (153).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (156).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (157).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (159).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (161).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (162).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (163).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (165).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (166).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (167).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (168).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (169).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (17).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (173).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (174).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (179).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (18).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (180).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (183).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (185).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (186).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (187).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (189).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (19).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (2).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (23).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (24).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (27).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (3).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (31).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (32).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (33).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (34).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (35).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (39).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (4).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (40).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (41).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (42).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (43).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (44).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (45).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (46).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (48).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (49).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (5).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (50).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (53).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (54).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (56).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (57).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (58).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (59).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (6).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (60).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (61).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (62).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (63).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (64).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (65).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (69).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (70).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (71).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (73).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (74).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (75).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (76).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (77).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (78).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (8).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (81).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (82).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (85).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (86).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (89).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (9).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (90).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (91).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (92).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (93).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (94).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (96).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (97).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (98).jpg,Leaf scald,train
+data/processed/rice_disease/train/Leaf scald/Leaf_scald  (99).jpg,Leaf scald,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (1).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (10).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (100).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (101).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (102).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (103).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (104).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (105).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (106).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (109).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (11).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (111).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (112).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (113).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (114).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (115).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (116).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (117).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (12).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (13).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (14).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (17).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (18).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (19).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (2).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (22).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (23).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (26).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (27).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (29).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (3).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (30).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (31).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (32).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (34).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (35).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (36).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (4).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (41).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (42).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (43).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (44).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (45).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (46).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (47).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (48).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (49).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (50).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (52).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (53).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (54).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (56).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (57).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (59).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (6).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (60).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (61).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (64).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (66).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (67).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (69).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (70).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (71).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (73).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (74).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (75).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (76).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (79).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (8).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (81).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (82).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (83).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (84).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (85).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (89).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (91).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (92).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (93).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (95).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (96).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (97).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Narrow Brown Leaf Spot/Narrow_brown_leaf_spot  (99).jpg,Narrow Brown Leaf Spot,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (1).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (100).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (101).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (105).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (107).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (108).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (109).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (11).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (110).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (111).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (112).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (113).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (114).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (116).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (117).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (12).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (122).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (123).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (124).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (126).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (127).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (129).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (131).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (132).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (133).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (136).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (137).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (139).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (140).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (141).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (144).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (145).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (147).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (148).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (149).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (15).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (151).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (152).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (153).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (154).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (155).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (157).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (159).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (16).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (160).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (163).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (164).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (165).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (166).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (167).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (169).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (17).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (170).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (171).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (172).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (173).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (174).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (175).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (176).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (177).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (179).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (18).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (180).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (181).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (182).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (184).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (187).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (188).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (189).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (19).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (190).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (191).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (192).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (193).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (195).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (197).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (2).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (20).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (200).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (202).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (203).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (204).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (205).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (207).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (208).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (209).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (21).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (210).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (211).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (213).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (214).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (215).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (22).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (26).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (28).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (3).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (30).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (33).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (34).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (35).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (37).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (40).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (41).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (42).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (43).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (45).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (46).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (48).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (49).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (5).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (50).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (51).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (52).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (53).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (54).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (55).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (56).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (57).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (59).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (60).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (61).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (63).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (64).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (65).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (66).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (7).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (70).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (72).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (73).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (74).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (76).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (77).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (79).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (8).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (81).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (82).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (83).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (84).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (85).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (87).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (88).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (9).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (90).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (91).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (92).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (93).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (94).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (95).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (96).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (98).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Rice Hispa/Rice_hispa  (99).jpg,Rice Hispa,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (100).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (101).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (102).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (104).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (105).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (107).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (109).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (11).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (110).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (112).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (114).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (115).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (117).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (118).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (12).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (120).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (121).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (122).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (124).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (125).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (126).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (127).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (128).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (129).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (13).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (130).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (131).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (133).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (134).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (135).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (136).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (137).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (138).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (140).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (141).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (142).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (143).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (146).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (147).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (148).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (15).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (150).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (152).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (153).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (154).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (155).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (157).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (158).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (159).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (161).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (162).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (163).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (164).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (165).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (167).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (168).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (169).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (170).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (171).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (172).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (173).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (174).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (176).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (177).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (180).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (181).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (182).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (184).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (185).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (186).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (188).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (189).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (19).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (190).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (191).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (192).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (194).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (196).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (197).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (198).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (199).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (2).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (200).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (201).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (203).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (206).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (207).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (209).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (211).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (212).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (213).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (215).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (216).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (219).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (22).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (221).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (222).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (223).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (226).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (227).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (229).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (23).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (230).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (232).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (233).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (234).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (235).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (238).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (239).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (240).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (241).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (243).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (245).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (246).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (247).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (248).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (249).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (25).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (250).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (251).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (252).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (254).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (255).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (256).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (257).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (258).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (259).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (26).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (260).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (261).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (262).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (264).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (265).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (268).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (269).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (27).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (271).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (28).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (29).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (3).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (30).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (31).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (33).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (34).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (35).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (37).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (38).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (39).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (40).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (41).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (42).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (43).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (44).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (45).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (46).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (47).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (48).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (49).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (50).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (52).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (53).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (54).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (55).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (56).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (6).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (61).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (62).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (63).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (66).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (67).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (69).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (7).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (70).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (71).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (73).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (74).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (78).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (8).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (81).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (83).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (84).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (87).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (90).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (93).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (94).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (96).jpg,Sheath Blight,train
+data/processed/rice_disease/train/Sheath Blight/Sheath_blight  (99).jpg,Sheath Blight,train
