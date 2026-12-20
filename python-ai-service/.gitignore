@@ -18,6 +18,15 @@ __pycache__/
 .env.*
 !.env.example
 
+# Datasets
+data/raw/
+data/processed/
+
+# Training checkpoints
+epoch_*.pt
+finetune_epoch_*.pt
+**/checkpoints/
+
 # Trained ML model artifacts & weights
 *.pkl
 *.joblib
@@ -31,6 +40,10 @@ __pycache__/
 *.tflite
 *.safetensors
 *.bin
+
+# Allow ONLY required production model files
+!artifacts/rice_disease_finetuning/best_finetuned_model.pt
+!artifacts/crop_recommendation/crop_recommendation_model.joblib
 
 # Temporary files, logs, and OS/IDE artifacts
 *.log
