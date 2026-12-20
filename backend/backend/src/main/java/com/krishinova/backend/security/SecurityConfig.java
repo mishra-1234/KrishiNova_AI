@@ -89,6 +89,7 @@ public class SecurityConfig {
                             "/api/crops/**",
                             "/api/weather/**",
                             "/api/mandi/**",
+                            "/api/mandi-prices/**",
                             "/api/schemes/**",
                             "/api/notifications/**",
                             "/api/assistant/**"

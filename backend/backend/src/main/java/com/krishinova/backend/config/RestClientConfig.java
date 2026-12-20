@@ -34,4 +34,14 @@ public class RestClientConfig {
                 .requestFactory(factory)
                 .build();
     }
+
+    @Bean
+    public RestClient governmentMandiRestClient(GovernmentMandiProperties mandiProperties) {
+        SimpleClientHttpRequestFactory factory = new SimpleClientHttpRequestFactory();
+        factory.setConnectTimeout(Duration.ofMillis(Math.max(1000L, mandiProperties.getConnectTimeoutMs())));
+        factory.setReadTimeout(Duration.ofMillis(Math.max(1000L, mandiProperties.getReadTimeoutMs())));
+        return RestClient.builder()
+                .requestFactory(factory)
+                .build();
+    }
 }

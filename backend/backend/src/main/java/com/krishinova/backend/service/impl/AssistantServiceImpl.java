@@ -39,13 +39,16 @@ public class AssistantServiceImpl implements AssistantService {
                 : request.getLanguage().trim().toLowerCase();
 
         AssistantReply reply = assistantProvider.generateReply(user.getId(), request.getMessage().trim(), language);
+        String boundedReply = reply.reply().length() > 4000
+                ? reply.reply().substring(0, 3997) + "..."
+                : reply.reply();
 
         AssistantMessage saved = new AssistantMessage();
         saved.setUser(user);
         saved.setLanguage(language);
         saved.setUserMessage(request.getMessage().trim());
-        saved.setAssistantReply(reply.reply());
-        saved.setProviderSource(reply.providerSource() != null ? reply.providerSource() : "EXTERNAL_AI");
+        saved.setAssistantReply(boundedReply);
+        saved.setProviderSource(reply.providerSource() != null ? reply.providerSource() : "GOOGLE_GEMINI");
 
         return AssistantMessageResponse.fromEntity(repository.save(saved));
     }

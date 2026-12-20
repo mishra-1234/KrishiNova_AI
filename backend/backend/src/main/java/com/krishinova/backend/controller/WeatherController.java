@@ -1,6 +1,8 @@
 package com.krishinova.backend.controller;
 
 import com.krishinova.backend.dto.response.ApiResponse;
+import com.krishinova.backend.dto.response.WeatherResponse;
+import com.krishinova.backend.dto.response.WeatherResponse.LocationSuggestion;
 import com.krishinova.backend.dto.response.WeatherResponses.AlertsResponse;
 import com.krishinova.backend.dto.response.WeatherResponses.CurrentWeatherResponse;
 import com.krishinova.backend.dto.response.WeatherResponses.ForecastResponse;
@@ -11,6 +13,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/api/weather")
 public class WeatherController {
@@ -19,6 +23,23 @@ public class WeatherController {
 
     public WeatherController(WeatherService weatherService) {
         this.weatherService = weatherService;
+    }
+
+    @GetMapping
+    public ResponseEntity<ApiResponse<WeatherResponse>> getWeatherByCoordinates(
+            @RequestParam Double latitude,
+            @RequestParam Double longitude) {
+        return ResponseEntity.ok(ApiResponse.success(
+                "Weather forecast fetched successfully",
+                weatherService.getWeatherForecast(latitude, longitude)));
+    }
+
+    @GetMapping("/locations")
+    public ResponseEntity<ApiResponse<List<LocationSuggestion>>> searchLocations(
+            @RequestParam String query) {
+        return ResponseEntity.ok(ApiResponse.success(
+                "Weather locations fetched successfully",
+                weatherService.searchLocations(query)));
     }
 
     @GetMapping("/current")

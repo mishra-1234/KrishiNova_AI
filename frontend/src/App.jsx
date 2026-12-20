@@ -71,7 +71,7 @@ const FARMER_NAV_ITEMS = [
   { to: '/farmer/disease', labelKey: 'nav.diseaseDetection', icon: ScanLine },
   { to: '/farmer/fertilizer', labelKey: 'nav.fertilizerAdvisor', icon: FlaskConical },
   { to: '/farmer/weather', labelKey: 'nav.weather', icon: CloudSun },
-  { to: '/farmer/mandi', labelKey: 'nav.mandiPrices', icon: Store },
+  { to: '/farmer/mandi-prices', labelKey: 'nav.mandiPrices', icon: Store },
   { to: '/farmer/irrigation', labelKey: 'nav.irrigation', icon: Droplets },
   { to: '/farmer/planner', labelKey: 'nav.farmPlanner', icon: CalendarCheck2 },
   { to: '/farmer/finance', labelKey: 'nav.finance', icon: Wallet },
@@ -119,7 +119,8 @@ export default function App() {
               <Route path="/farmer/disease" element={<DiseaseDetectionPage />} />
               <Route path="/farmer/fertilizer" element={<FertilizerAdvisorPage />} />
               <Route path="/farmer/weather" element={<WeatherPage />} />
-              <Route path="/farmer/mandi" element={<MandiPricesPage />} />
+              <Route path="/farmer/mandi-prices" element={<MandiPricesPage />} />
+              <Route path="/farmer/mandi" element={<Navigate to="/farmer/mandi-prices" replace />} />
               <Route path="/farmer/irrigation" element={<IrrigationAdvisorPage />} />
               <Route path="/farmer/planner" element={<FarmPlannerPage />} />
               <Route path="/farmer/finance" element={<FinancePage />} />

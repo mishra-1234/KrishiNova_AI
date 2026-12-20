@@ -49,3 +49,6 @@ desktop.ini
 *.tmp
 *.bak
 *.swp
+
+# User uploaded files
+backend/uploads/profile-photos/

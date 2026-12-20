@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import {
   ArrowRight,
+  ArrowUpRight,
   BarChart3,
   Bug,
   CloudSun,
@@ -12,6 +13,7 @@ import {
   Layers,
   LayoutDashboard,
   LogOut,
+  Mail,
   Menu,
   ShieldCheck,
   Sparkles,
@@ -452,6 +454,183 @@ export default function LandingPage() {
             )}
           </div>
         </RevealSection>
+      </section>
+
+      {/* Meet the Developer */}
+      <section
+        id="developer"
+        aria-labelledby="developer-heading"
+        className="relative overflow-hidden bg-[#E8DCC4] kn-grain-pattern py-16 sm:py-20 border-t border-[#D8C39A]"
+      >
+        <FloatingBotanical
+          className="pointer-events-none hidden md:block absolute right-8 top-8 opacity-20"
+          duration={8}
+          yOffset={6}
+        >
+          <BotanicalLeafSilhouette className="h-28 w-28 text-[#657C52]" />
+        </FloatingBotanical>
+        <FloatingBotanical
+          className="pointer-events-none hidden md:block absolute left-6 bottom-6 opacity-15"
+          duration={9}
+          yOffset={5}
+        >
+          <WheatStalkIllustration className="h-32 w-32 text-[#657C52]" />
+        </FloatingBotanical>
+
+        <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <RevealSection className="rounded-3xl border border-[#D8C39A] bg-gradient-to-br from-[#F6EFE0] via-[#F2E9D6] to-[#E8DCC4] p-6 sm:p-10 lg:p-12 shadow-[0_18px_40px_-20px_rgba(22,78,74,0.28)]">
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-12">
+              <div className="lg:col-span-5 flex justify-center">
+                <motion.div
+                  whileHover={{ y: -3 }}
+                  transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+                  className="relative w-full max-w-[300px] sm:max-w-[330px]"
+                >
+                  <div
+                    className="pointer-events-none absolute -inset-2.5 rounded-[1.9rem] bg-gradient-to-br from-[#D8C39A]/65 via-[#657C52]/20 to-[#C47752]/25 -rotate-2"
+                    aria-hidden="true"
+                  />
+                  <div className="relative overflow-hidden rounded-3xl border-2 border-[#164E4A]/20 bg-[#D8C39A]/40 shadow-xl aspect-[4/5]">
+                    <img
+                      src="/images/developer-photo.webp"
+                      alt={t('landing.developer.photoAlt')}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover object-top transition-transform duration-700 hover:scale-[1.03]"
+                    />
+                    <div
+                      className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#164E4A]/55 via-[#164E4A]/15 to-transparent"
+                      aria-hidden="true"
+                    />
+                    <span className="absolute bottom-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#164E4A]/92 border border-[#D8C39A]/50 px-3.5 py-1 text-xs font-semibold text-[#FAF4E8] shadow-sm backdrop-blur-sm">
+                      {t('landing.developer.passion')}
+                    </span>
+                  </div>
+                </motion.div>
+              </div>
+
+              <div className="lg:col-span-7 text-center lg:text-left">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#657C52]">
+                  {t('landing.developer.label')}
+                </p>
+                <h2
+                  id="developer-heading"
+                  className="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-[#164E4A]"
+                >
+                  {t('landing.developer.heading')}
+                </h2>
+
+                <div className="mt-5 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-[#164E4A]">
+                    {t('landing.developer.name')}
+                  </h3>
+                  <span className="inline-flex items-center rounded-full bg-[#C47752]/15 border border-[#C47752]/45 px-3.5 py-1 text-xs font-bold text-[#9D5332]">
+                    {t('landing.developer.role')}
+                  </span>
+                </div>
+
+                <p className="mt-3 text-base font-semibold text-[#373B32]">
+                  {t('landing.developer.description')}
+                </p>
+
+                <blockquote className="mt-6 rounded-2xl border-l-4 border-[#C47752] bg-[#FAF4E8]/85 px-5 py-4 text-left shadow-sm">
+                  <p className="text-lg sm:text-xl font-bold leading-snug text-[#164E4A]">
+                    {t('landing.developer.mainMessage')}
+                  </p>
+                </blockquote>
+
+                <p className="mt-5 text-base leading-relaxed text-[#373B32]/90">
+                  {t('landing.developer.supportingText')}
+                </p>
+
+                <div className="mt-6 pt-5 border-t border-[#D8C39A] flex flex-wrap items-center justify-center lg:justify-between gap-3 text-sm">
+                  <span className="inline-flex items-center gap-2 font-semibold text-[#657C52]">
+                    <Sprout className="h-4 w-4 text-[#C47752]" />
+                    <span>{t('landing.developer.passion')}</span>
+                  </span>
+                  <span className="text-xs font-semibold uppercase tracking-wider text-[#373B32]/70">
+                    {t('brand.name')} {t('brand.ai')}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </RevealSection>
+        </div>
+      </section>
+
+      {/* Admin Access Request */}
+      <section
+        id="admin-access"
+        className="relative overflow-hidden bg-[#164E4A] py-14 sm:py-16 border-t border-[#D8C39A]/25"
+      >
+        <div
+          className="pointer-events-none absolute inset-0 opacity-20"
+          style={{
+            backgroundImage:
+              'radial-gradient(circle at 12% 20%, rgba(101, 124, 82, 0.55) 0%, transparent 45%), radial-gradient(circle at 88% 82%, rgba(196, 119, 82, 0.35) 0%, transparent 48%)',
+          }}
+        />
+        <FloatingBotanical
+          className="pointer-events-none hidden lg:block absolute right-6 top-6 opacity-20"
+          duration={8}
+          yOffset={5}
+        >
+          <BotanicalLeafSilhouette className="h-28 w-28 text-[#D8C39A]" />
+        </FloatingBotanical>
+
+        <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <RevealSection className="relative overflow-hidden rounded-3xl border border-[#D8C39A]/35 bg-gradient-to-br from-[#113F3C] via-[#164E4A] to-[#234A3F] p-7 sm:p-10 lg:p-12 shadow-2xl">
+            <div className="pointer-events-none hidden sm:block absolute -left-6 -bottom-8 opacity-15">
+              <WheatStalkIllustration className="h-40 w-40 text-[#D8C39A]" />
+            </div>
+
+            <div className="relative z-10 grid gap-8 lg:grid-cols-12 lg:items-center">
+              <div className="lg:col-span-7 text-center lg:text-left">
+                <div className="inline-flex items-center gap-2 rounded-full bg-[#C47752]/25 border border-[#C47752]/60 px-3.5 py-1 text-xs font-bold tracking-wide text-[#FAF4E8]">
+                  <ShieldCheck className="h-4 w-4 text-[#D8C39A]" />
+                  <span>{t('landing.adminAccess.badge')}</span>
+                </div>
+
+                <h2 className="mt-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-[#FAF4E8]">
+                  {t('landing.adminAccess.title')}
+                </h2>
+
+                <p className="mt-3 text-base text-[#E8DCC4]/95 leading-relaxed">
+                  {t('landing.adminAccess.body')}
+                </p>
+
+                <p className="mt-4 text-sm text-[#D8C39A] font-medium">
+                  {t('landing.adminAccess.note')}
+                </p>
+              </div>
+
+              <div className="lg:col-span-5 flex justify-center lg:justify-end">
+                <motion.a
+                  href="mailto:krishinovaai@gmail.com"
+                  whileHover={{ y: -3, scale: 1.015 }}
+                  whileTap={{ scale: 0.985 }}
+                  transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+                  className="group flex w-full max-w-md items-center justify-between gap-4 rounded-2xl border-2 border-[#D8C39A] bg-[#E8DCC4] px-5 py-4 text-left shadow-lg transition-colors duration-200 hover:border-[#C47752] hover:bg-[#FAF4E8] hover:shadow-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C47752] focus-visible:ring-offset-2 focus-visible:ring-offset-[#164E4A]"
+                >
+                  <div className="flex items-center gap-3.5 min-w-0">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#C47752] text-[#FAF4E8] shadow-sm transition-colors duration-200 group-hover:bg-[#164E4A]">
+                      <Mail className="h-5 w-5" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-[11px] font-bold uppercase tracking-wider text-[#657C52]">
+                        {t('landing.adminAccess.badge')}
+                      </span>
+                      <span className="mt-0.5 block truncate text-base sm:text-lg font-extrabold text-[#164E4A] underline decoration-[#C47752]/60 decoration-2 underline-offset-4 group-hover:text-[#373B32] group-hover:decoration-[#C47752]">
+                        {t('landing.adminAccess.email')}
+                      </span>
+                    </span>
+                  </div>
+                  <ArrowUpRight className="h-5 w-5 shrink-0 text-[#C47752] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#164E4A]" />
+                </motion.a>
+              </div>
+            </div>
+          </RevealSection>
+        </div>
       </section>
 
       {/* Footer */}
