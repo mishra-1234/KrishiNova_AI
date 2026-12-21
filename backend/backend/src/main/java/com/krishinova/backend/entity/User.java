@@ -44,9 +44,7 @@ public class User {
     private String phone;
 
     /**
-     * DEVELOPMENT ONLY: Stored as plain text for local learning/demo phase.
-     * SECURITY WARNING: Plain-text password storage is unsafe for real users
-     * and MUST be replaced with secure hashing (e.g. BCrypt/Argon2) before production.
+     * Password stored as a salted BCrypt hash (never exposed in API responses or logs).
      */
     @NotBlank(message = "Password is required")
     @Size(min = 6, max = 255, message = "Password must be at least 6 characters")

@@ -14,18 +14,21 @@ import com.krishinova.backend.exception.InvalidCredentialsException;
 import com.krishinova.backend.exception.ResourceNotFoundException;
 import com.krishinova.backend.repository.UserRepository;
 import com.krishinova.backend.security.JwtService;
+import com.krishinova.backend.security.PasswordMigrationHelper;
+import com.krishinova.backend.security.PasswordMigrationHelper.VerificationResult;
 import com.krishinova.backend.service.AuthService;
 import com.krishinova.backend.service.ProfilePhotoStorageService;
 import com.krishinova.backend.util.EmailValidator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.multipart.MultipartFile;
 
 import java.util.Locale;
-import java.util.Objects;
 
 @Service
 public class AuthServiceImpl implements AuthService {
@@ -35,21 +38,34 @@ public class AuthServiceImpl implements AuthService {
     private final UserRepository userRepository;
     private final JwtService jwtService;
     private final ProfilePhotoStorageService photoStorageService;
+    private final PasswordEncoder passwordEncoder;
 
     @Autowired
     public AuthServiceImpl(
             UserRepository userRepository,
             JwtService jwtService,
-            ProfilePhotoStorageService photoStorageService) {
+            ProfilePhotoStorageService photoStorageService,
+            PasswordEncoder passwordEncoder) {
         this.userRepository = userRepository;
         this.jwtService = jwtService;
         this.photoStorageService = photoStorageService != null
                 ? photoStorageService
                 : new ProfilePhotoStorageService("./uploads/profile-photos");
+        this.passwordEncoder = passwordEncoder != null
+                ? passwordEncoder
+                : new BCryptPasswordEncoder();
+    }
+
+    public AuthServiceImpl(
+            UserRepository userRepository,
+            JwtService jwtService,
+            ProfilePhotoStorageService photoStorageService) {
+        this(userRepository, jwtService, photoStorageService, new BCryptPasswordEncoder());
     }
 
     public AuthServiceImpl(UserRepository userRepository, JwtService jwtService) {
-        this(userRepository, jwtService, new ProfilePhotoStorageService("./uploads/profile-photos"));
+        this(userRepository, jwtService, new ProfilePhotoStorageService("./uploads/profile-photos"),
+                new BCryptPasswordEncoder());
     }
 
     @Override
@@ -83,12 +99,7 @@ public class AuthServiceImpl implements AuthService {
         user.setFullName(request.getFullName().trim());
         user.setEmail(normalizedEmail);
         user.setPhone(normalizedPhone);
-        /*
-         * DEVELOPMENT ONLY: Storing plain-text password for local demo phase.
-         * SECURITY WARNING: Plain-text storage is unsafe and MUST be replaced
-         * with BCrypt/Argon2 password hashing before production deployment.
-         */
-        user.setPassword(request.getPassword());
+        user.setPassword(passwordEncoder.encode(request.getPassword()));
         user.setState(request.getState().trim());
         user.setDistrict(request.getDistrict().trim());
         user.setVillage(request.getVillage().trim());
@@ -118,23 +129,27 @@ public class AuthServiceImpl implements AuthService {
     }
 
     @Override
-    @Transactional(readOnly = true)
+    @Transactional
     public ApiResponse<LoginData> loginFarmer(LoginRequest request) {
         String normalizedEmail = normalizeEmail(request.getEmail());
 
         User user = userRepository.findByEmail(normalizedEmail)
                 .orElseThrow(() -> new InvalidCredentialsException("Invalid email or password"));
 
-        /*
-         * DEVELOPMENT ONLY: Plain-text password comparison for local demo phase.
-         * Never log submitted or stored passwords.
-         */
-        if (!Objects.equals(request.getPassword(), user.getPassword())) {
+        VerificationResult verification = PasswordMigrationHelper.verify(
+                request.getPassword(), user.getPassword(), passwordEncoder);
+        if (!verification.matched()) {
             throw new InvalidCredentialsException("Invalid email or password");
         }
 
         if (!Boolean.TRUE.equals(user.getActive())) {
             throw new AccountInactiveException("Account is inactive. Please contact administrator.");
+        }
+
+        if (verification.needsHashUpgrade()) {
+            user.setPassword(passwordEncoder.encode(request.getPassword()));
+            userRepository.save(user);
+            log.info("Upgraded legacy password hash to BCrypt for userId={}", user.getId());
         }
 
         String accessToken = jwtService.generateToken(user);

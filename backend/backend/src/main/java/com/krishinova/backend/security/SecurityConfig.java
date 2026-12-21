@@ -1,5 +1,6 @@
 package com.krishinova.backend.security;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -11,37 +12,78 @@ import org.springframework.security.config.annotation.web.configurers.AbstractHt
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
+import java.util.Arrays;
 import java.util.List;
 
 /**
- * Stateless Spring Security configuration using JWT Bearer token authentication.
- * Passwords remain plain-text for local demonstration only (no PasswordEncoder/BCrypt).
+ * Stateless Spring Security configuration using JWT Bearer token authentication
+ * and BCrypt password hashing.
  */
 @Configuration
 @EnableWebSecurity
 @EnableMethodSecurity
 public class SecurityConfig {
 
+    private static final String DEFAULT_CORS_ORIGINS = "http://localhost:5173";
+
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
     private final CustomAuthenticationEntryPoint authenticationEntryPoint;
     private final CustomAccessDeniedHandler accessDeniedHandler;
     private final boolean swaggerEnabled;
+    private final List<String> allowedOrigins;
+
+    @Autowired
+    public SecurityConfig(
+            JwtAuthenticationFilter jwtAuthenticationFilter,
+            CustomAuthenticationEntryPoint authenticationEntryPoint,
+            CustomAccessDeniedHandler accessDeniedHandler,
+            @Value("${app.swagger.enabled:false}") boolean swaggerEnabled,
+            @Value("${app.cors.allowed-origins:" + DEFAULT_CORS_ORIGINS + "}") String allowedOriginsRaw) {
+        this.jwtAuthenticationFilter = jwtAuthenticationFilter;
+        this.authenticationEntryPoint = authenticationEntryPoint;
+        this.accessDeniedHandler = accessDeniedHandler;
+        this.swaggerEnabled = swaggerEnabled;
+        this.allowedOrigins = parseAllowedOrigins(allowedOriginsRaw);
+    }
 
     public SecurityConfig(
             JwtAuthenticationFilter jwtAuthenticationFilter,
             CustomAuthenticationEntryPoint authenticationEntryPoint,
             CustomAccessDeniedHandler accessDeniedHandler,
-            @Value("${app.swagger.enabled:false}") boolean swaggerEnabled) {
-        this.jwtAuthenticationFilter = jwtAuthenticationFilter;
-        this.authenticationEntryPoint = authenticationEntryPoint;
-        this.accessDeniedHandler = accessDeniedHandler;
-        this.swaggerEnabled = swaggerEnabled;
+            boolean swaggerEnabled) {
+        this(jwtAuthenticationFilter, authenticationEntryPoint, accessDeniedHandler, swaggerEnabled, DEFAULT_CORS_ORIGINS);
+    }
+
+    static List<String> parseAllowedOrigins(String rawOrigins) {
+        String source = (rawOrigins == null || rawOrigins.isBlank()) ? DEFAULT_CORS_ORIGINS : rawOrigins;
+        List<String> origins = Arrays.stream(source.split(","))
+                .map(String::trim)
+                .map(origin -> origin.replaceAll("/+$", ""))
+                .filter(origin -> !origin.isEmpty())
+                .distinct()
+                .toList();
+
+        if (origins.isEmpty()) {
+            throw new IllegalStateException("CORS_ALLOWED_ORIGINS must specify at least one valid origin.");
+        }
+        if (origins.stream().anyMatch("*"::equals)) {
+            throw new IllegalStateException(
+                    "Wildcard '*' cannot be used in CORS_ALLOWED_ORIGINS when credentials are enabled.");
+        }
+        return origins;
+    }
+
+    @Bean
+    public PasswordEncoder passwordEncoder() {
+        return new BCryptPasswordEncoder();
     }
 
     @Bean
@@ -115,7 +157,7 @@ public class SecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
-        configuration.setAllowedOrigins(List.of("http://localhost:5173"));
+        configuration.setAllowedOrigins(allowedOrigins);
         configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("*"));
         configuration.setAllowCredentials(true);

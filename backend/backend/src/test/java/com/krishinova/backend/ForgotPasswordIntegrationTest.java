@@ -3,7 +3,10 @@ package com.krishinova.backend;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.krishinova.backend.entity.PasswordResetOtp;
+import com.krishinova.backend.entity.User;
 import com.krishinova.backend.repository.PasswordResetOtpRepository;
+import com.krishinova.backend.repository.UserRepository;
+import com.krishinova.backend.security.PasswordMigrationHelper;
 import com.krishinova.backend.service.ForgotPasswordRateLimiter;
 import com.krishinova.backend.service.OtpEmailService;
 import org.junit.jupiter.api.BeforeEach;
@@ -46,6 +49,9 @@ class ForgotPasswordIntegrationTest {
 
     @Autowired
     private PasswordResetOtpRepository otpRepository;
+
+    @Autowired
+    private UserRepository userRepository;
 
     @Autowired
     private ForgotPasswordRateLimiter rateLimiter;
@@ -167,6 +173,10 @@ class ForgotPasswordIntegrationTest {
                         .content(resetBody))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true));
+
+        User updatedUser = userRepository.findByEmail(email).orElseThrow();
+        assertNotEquals("newPass456", updatedUser.getPassword());
+        assertTrue(PasswordMigrationHelper.isBcryptHash(updatedUser.getPassword()));
 
         // Reset token cannot be reused
         mockMvc.perform(post("/api/auth/forgot-password/reset-password")

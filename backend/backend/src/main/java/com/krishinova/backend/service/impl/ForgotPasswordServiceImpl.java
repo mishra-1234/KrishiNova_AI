@@ -17,6 +17,9 @@ import com.krishinova.backend.service.OtpEmailService;
 import com.krishinova.backend.util.EmailValidator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -46,19 +49,31 @@ public class ForgotPasswordServiceImpl implements ForgotPasswordService {
     private final PasswordResetOtpRepository otpRepository;
     private final OtpEmailService otpEmailService;
     private final ForgotPasswordRateLimiter rateLimiter;
+    private final PasswordEncoder passwordEncoder;
     private final SecureRandom secureRandom = new SecureRandom();
     private final Clock clock;
+
+    @Autowired
+    public ForgotPasswordServiceImpl(
+            UserRepository userRepository,
+            PasswordResetOtpRepository otpRepository,
+            OtpEmailService otpEmailService,
+            ForgotPasswordRateLimiter rateLimiter,
+            PasswordEncoder passwordEncoder) {
+        this.userRepository = userRepository;
+        this.otpRepository = otpRepository;
+        this.otpEmailService = otpEmailService;
+        this.rateLimiter = rateLimiter;
+        this.passwordEncoder = passwordEncoder != null ? passwordEncoder : new BCryptPasswordEncoder();
+        this.clock = Clock.systemDefaultZone();
+    }
 
     public ForgotPasswordServiceImpl(
             UserRepository userRepository,
             PasswordResetOtpRepository otpRepository,
             OtpEmailService otpEmailService,
             ForgotPasswordRateLimiter rateLimiter) {
-        this.userRepository = userRepository;
-        this.otpRepository = otpRepository;
-        this.otpEmailService = otpEmailService;
-        this.rateLimiter = rateLimiter;
-        this.clock = Clock.systemDefaultZone();
+        this(userRepository, otpRepository, otpEmailService, rateLimiter, new BCryptPasswordEncoder());
     }
 
     @Override
@@ -202,11 +217,7 @@ public class ForgotPasswordServiceImpl implements ForgotPasswordService {
         record.setInvalidated(true);
         otpRepository.saveAndFlush(record);
 
-        /*
-         * DEVELOPMENT ONLY: Preserving plain-text password storage for local demo compatibility
-         * as required across existing authentication modules. Never log password values.
-         */
-        user.setPassword(request.getNewPassword());
+        user.setPassword(passwordEncoder.encode(request.getNewPassword()));
         userRepository.saveAndFlush(user);
 
         log.info("Password reset completed for userId={}", user.getId());

@@ -1,0 +1,51 @@
+warning: in the working copy of 'backend/backend/src/main/resources/application.properties', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/backend/backend/src/main/resources/application.properties b/backend/backend/src/main/resources/application.properties[m
+[1mindex f721c87..978b801 100644[m
+[1m--- a/backend/backend/src/main/resources/application.properties[m
+[1m+++ b/backend/backend/src/main/resources/application.properties[m
+[36m@@ -1,32 +1,33 @@[m
+ spring.application.name=KrishiNova[m
+ spring.config.import=optional:file:.env[.properties],optional:file:../.env[.properties][m
+ [m
+[31m-# PostgreSQL Database Configuration[m
+[31m-spring.datasource.url=jdbc:postgresql://localhost:5432/krishinova_db[m
+[31m-spring.datasource.username=postgres[m
+[31m-spring.datasource.password=Dibya@1234[m
+[32m+[m[32m# PostgreSQL Database Configuration (required via environment variables in production)[m
+[32m+[m[32mspring.datasource.url=${DB_URL:}[m
+[32m+[m[32mspring.datasource.username=${DB_USERNAME:}[m
+[32m+[m[32mspring.datasource.password=${DB_PASSWORD:}[m
+ spring.datasource.driver-class-name=org.postgresql.Driver[m
+ [m
+ # JPA / Hibernate (schema managed by Flyway)[m
+ spring.jpa.hibernate.ddl-auto=validate[m
+[31m-spring.jpa.show-sql=true[m
+[31m-spring.jpa.properties.hibernate.format_sql=true[m
+[32m+[m[32mspring.jpa.show-sql=${JPA_SHOW_SQL:false}[m
+[32m+[m[32mspring.jpa.properties.hibernate.format_sql=${JPA_FORMAT_SQL:false}[m
+ [m
+ # Flyway Migration Configuration[m
+ spring.flyway.enabled=true[m
+ spring.flyway.baseline-on-migrate=true[m
+ spring.flyway.baseline-version=0[m
+ [m
+[31m-server.port=8080[m
+[32m+[m[32mserver.port=${PORT:8080}[m
+ [m
+[32m+[m[32m# CORS Configuration (comma-separated frontend origins; wildcard '*' is disallowed with credentials)[m
+[32m+[m[32mapp.cors.allowed-origins=${CORS_ALLOWED_ORIGINS:http://localhost:5173}[m
+ [m
+[31m-[m
+[31m-# JWT Configuration (set JWT_SECRET in environment variables; fallback is local dev only)[m
+[31m-app.jwt.secret=${JWT_SECRET:KrishiNovaDevOnlySecretKeyChangeInProduction2026MustBeAtLeast32Bytes}[m
+[32m+[m[32m# JWT Configuration (JWT_SECRET environment variable is required; >= 32 bytes for HS256)[m
+[32m+[m[32mapp.jwt.secret=${JWT_SECRET:}[m
+ app.jwt.expiration-seconds=${JWT_EXPIRATION_SECONDS:86400}[m
+ [m
+[31m-# Swagger/OpenAPI access (enable only in local development)[m
+[31m-app.swagger.enabled=${SWAGGER_ENABLED:true}[m
+[32m+[m[32m# Swagger/OpenAPI access (disabled by default in production; set SWAGGER_ENABLED=true locally)[m
+[32m+[m[32mapp.swagger.enabled=${SWAGGER_ENABLED:false}[m
+ [m
+ # Python FastAPI AI Provider Configuration (disabled by default until AI service runs)[m
+ app.ai.enabled=${AI_SERVICE_ENABLED:false}[m

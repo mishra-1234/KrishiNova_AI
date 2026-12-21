@@ -14,6 +14,7 @@ import com.krishinova.backend.exception.InvalidCredentialsException;
 import com.krishinova.backend.exception.ResourceNotFoundException;
 import com.krishinova.backend.repository.UserRepository;
 import com.krishinova.backend.security.JwtService;
+import com.krishinova.backend.security.PasswordMigrationHelper;
 import io.jsonwebtoken.Claims;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -21,15 +22,19 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 
 import java.time.LocalDateTime;
 import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
@@ -40,6 +45,7 @@ class AuthServiceImplTest {
     private UserRepository userRepository;
 
     private JwtService jwtService;
+    private PasswordEncoder passwordEncoder;
     private AuthServiceImpl authService;
 
     private RegisterRequest registerRequest;
@@ -48,7 +54,8 @@ class AuthServiceImplTest {
     @BeforeEach
     void setUp() {
         jwtService = new JwtService("TestJwtSecretKeyForUnitTestingAtLeast32BytesLong!", 86400);
-        authService = new AuthServiceImpl(userRepository, jwtService);
+        passwordEncoder = new BCryptPasswordEncoder();
+        authService = new AuthServiceImpl(userRepository, jwtService, null, passwordEncoder);
 
         registerRequest = new RegisterRequest();
         registerRequest.setFullName("Dibyajeet Mishra");
@@ -64,7 +71,7 @@ class AuthServiceImplTest {
         savedFarmer.setFullName("Dibyajeet Mishra");
         savedFarmer.setEmail("farmer@example.com");
         savedFarmer.setPhone("9876543210");
-        savedFarmer.setPassword("123456");
+        savedFarmer.setPassword(passwordEncoder.encode("123456"));
         savedFarmer.setState("Odisha");
         savedFarmer.setDistrict("Ganjam");
         savedFarmer.setVillage("Brahmapur");
@@ -74,7 +81,7 @@ class AuthServiceImplTest {
     }
 
     @Test
-    void registerFarmer_assignsFarmerRoleAndPlainTextPassword() {
+    void registerFarmer_assignsFarmerRoleAndHashesPasswordWithBcrypt() {
         when(userRepository.existsByEmail("farmer@example.com")).thenReturn(false);
         when(userRepository.existsByPhone("9876543210")).thenReturn(false);
         when(userRepository.save(any(User.class))).thenReturn(savedFarmer);
@@ -85,7 +92,10 @@ class AuthServiceImplTest {
         verify(userRepository).save(userCaptor.capture());
         assertEquals(Role.FARMER, userCaptor.getValue().getRole());
         assertEquals("farmer@example.com", userCaptor.getValue().getEmail());
-        assertEquals("123456", userCaptor.getValue().getPassword());
+        String encoded = userCaptor.getValue().getPassword();
+        assertNotEquals("123456", encoded);
+        assertTrue(PasswordMigrationHelper.isBcryptHash(encoded));
+        assertTrue(passwordEncoder.matches("123456", encoded));
         assertTrue(Boolean.TRUE.equals(userCaptor.getValue().getActive()));
 
         assertTrue(response.isSuccess());
@@ -140,6 +150,37 @@ class AuthServiceImplTest {
         assertEquals("farmer@example.com", jwtService.extractEmail(claims));
         assertEquals(1L, jwtService.extractUserId(claims));
         assertEquals(Role.FARMER, jwtService.extractRole(claims));
+        verify(userRepository, never()).save(any(User.class));
+    }
+
+    @Test
+    void loginFarmer_upgradesLegacyPlainTextPasswordToBcryptWithoutInvalidatingAccount() {
+        User legacyFarmer = new User();
+        legacyFarmer.setId(2L);
+        legacyFarmer.setFullName("Legacy Farmer");
+        legacyFarmer.setEmail("legacy@example.com");
+        legacyFarmer.setPhone("9876543219");
+        legacyFarmer.setPassword("legacyPass123");
+        legacyFarmer.setState("Odisha");
+        legacyFarmer.setDistrict("Khordha");
+        legacyFarmer.setVillage("Jatni");
+        legacyFarmer.setRole(Role.FARMER);
+        legacyFarmer.setActive(true);
+
+        LoginRequest loginRequest = new LoginRequest();
+        loginRequest.setEmail("legacy@example.com");
+        loginRequest.setPassword("legacyPass123");
+
+        when(userRepository.findByEmail("legacy@example.com")).thenReturn(Optional.of(legacyFarmer));
+
+        ApiResponse<LoginData> response = authService.loginFarmer(loginRequest);
+
+        assertTrue(response.isSuccess());
+        assertNotNull(response.getData());
+        verify(userRepository).save(legacyFarmer);
+        assertNotEquals("legacyPass123", legacyFarmer.getPassword());
+        assertTrue(PasswordMigrationHelper.isBcryptHash(legacyFarmer.getPassword()));
+        assertTrue(passwordEncoder.matches("legacyPass123", legacyFarmer.getPassword()));
     }
 
     @Test
