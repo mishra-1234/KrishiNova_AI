@@ -3,23 +3,17 @@ import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
 
+const DEFAULT_SITE_URL = 'https://krishi-nova-ai.vercel.app'
+
 function socialMetaUrlPlugin(rawSiteUrl) {
   const siteUrl = (rawSiteUrl || '').trim().replace(/\/+$/, '')
   return {
     name: 'krishinova-social-meta-url',
     transformIndexHtml(html) {
-      if (!siteUrl) {
+      if (!siteUrl || siteUrl === DEFAULT_SITE_URL) {
         return html
       }
-      const absoluteImage = `${siteUrl}/krishinova-social-preview.png`
-      let updated = html.replaceAll('content="/krishinova-social-preview.png"', `content="${absoluteImage}"`)
-      if (!updated.includes('property="og:url"')) {
-        updated = updated.replace(
-          '    <meta property="og:type"',
-          `    <meta property="og:url" content="${siteUrl}/" />\n    <meta property="og:type"`
-        )
-      }
-      return updated
+      return html.replaceAll(DEFAULT_SITE_URL, siteUrl)
     },
   }
 }
