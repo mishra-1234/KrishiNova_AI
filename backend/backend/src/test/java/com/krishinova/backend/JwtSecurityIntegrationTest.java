@@ -103,6 +103,24 @@ class JwtSecurityIntegrationTest {
     }
 
     @Test
+    void actuatorHealthAndProbes_allowUnauthenticatedGetOnly_whileApisRemainProtected() throws Exception {
+        mockMvc.perform(get("/actuator/health"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.status").value("UP"));
+
+        mockMvc.perform(get("/actuator/health/readiness"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.status").exists());
+
+        mockMvc.perform(get("/actuator/health/liveness"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.status").exists());
+
+        mockMvc.perform(post("/actuator/health"))
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
     void missingJwtAndLegacyEmailHeaderOnly_return401() throws Exception {
         mockMvc.perform(get("/api/auth/profile")
                         .header("X-User-Email", "farmer@example.com"))

@@ -105,7 +105,7 @@ public class SecurityConfig {
                             "/api/auth/login",
                             "/api/auth/forgot-password/**"
                     ).permitAll();
-                    auth.requestMatchers("/actuator/health").permitAll();
+                    auth.requestMatchers(HttpMethod.GET, "/actuator/health", "/actuator/health/**").permitAll();
 
                     if (swaggerEnabled) {
                         auth.requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll();
